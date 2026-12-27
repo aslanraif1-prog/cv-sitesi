@@ -13,4 +13,3 @@ Bursa Uludağ Üniversitesi Bilgisayar Mühendisliği 1. sınıf öğrencisi ola
 
 ## Nasıl Açılır?
 Dosyaları indirip `index.html` dosyasına çift tıklayarak tarayıcıda doğrudan açabilirsiniz.
-*(Siteyi GitHub Pages'te yayınladıysan buraya canlı linkini de ekleyebilirsin.)*
